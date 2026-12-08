@@ -37,11 +37,12 @@ void solve(){
     cin>>n>>s;
     vi a(n);
     read(a,n);
-    int sum=0, l=0,ans=-1;
-    for(int r=0;r<n;r++){
+    int sum=0,l=0,r=0,ans=-1;
+    while(r<n){
         sum+=a[r];
-        while(sum>s) sum-=a[l++];
-        if(sum==s)ans= max(ans,r-l+1);
+        while(sum>s)sum-=a[l++];
+        if(sum==s)ans=max(ans,r-l+1);
+        r++;
     }
     if(ans==-1)cout<<-1;
     else cout<<n-ans;
