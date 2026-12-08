@@ -1,32 +1,58 @@
 #include <bits/stdc++.h>
 using namespace std;
  
-#define int long long
+// --- SPEED ---
+#define fastio ios_base::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL);
  
+// --- DATA TYPES ---
+typedef long long ll;
+typedef long double ld;
+typedef vector<int> vi;
+typedef vector<ll> vll;
+typedef pair<int, int> pii;
+typedef pair<ll, ll> pll;
+ 
+// --- LOOPS ---
+#define rep(i, a, b) for(int i = a; i < b; i++)
+#define rep_n(i, n) for (int i = 0; i < n; i++)
+#define rev(i, a, b) for (int i = a; i >= b; i--)
+ 
+// --- CONVENIENCE ---
+#define pb push_back
+#define all(v) v.begin(), v.end()
+#define rall(v) v.rbegin(), v.rend()
+#define sz(a) (int)a.size()
+#define F first
+#define S second
+ 
+// --- CONSTANTS ---
+const int MOD = 1e9 + 7;
+const ll INF = 1e18;
+ 
+// --- LOGIC ---
 void solve() {
-    int n;
+    int n,tot=0,max_p=0,a,b;
     cin>>n;
-    int cur=0, ans=0;
-    for (int i=0;i<n;i++) {
-        int a,b;
+    while(n--){
         cin>>a>>b;
-        cur-=a;
-        cur+=b;
-        ans=max(ans,cur);
+        tot=tot-a+b;
+        if(tot>max_p){
+            max_p=tot;
+        }
     }
-    cout<<ans<<endl;
+    cout<<max_p<<endl;
+ 
 }
  
-int32_t main() {
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
+int main() {
+    fastio;
  
-    int test_case = 1;
-    // cin >> test_case;
- 
-    for (int i = 0; i < test_case; i++) {
+    int t = 1;
+    //cin >> t; 
+    
+    while(t--) {
         solve();
     }
- 
+    
     return 0;
 }
