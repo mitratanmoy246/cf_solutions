@@ -33,22 +33,21 @@ constexpr ll INF = 1000000000000000000LL;
 '
  
 void solve(){
-    int n;
+    int n,q;
     cin>>n;
-    vi v(n);
-    read(v,n);
+    vi a(n);
+    read(a,n);
     vi pref(n+1,0);
-    for(int i=1;i<=n;i++) pref[i]=pref[i-1]+v[i-1];
-    int c;
-    cin>>c;
-    while(c--){
+    for(int i=1;i<=n;i++) pref[i]=pref[i-1]+a[i-1];
+    cin>>q;
+    while(q--){
         int x;
         cin>>x;
         cout<<lower_bound(all(pref),x)-pref.begin()<<endl;
     }
 }
  
-int main(){
+signed main(){
     fast;
  
     int test_case=1;
