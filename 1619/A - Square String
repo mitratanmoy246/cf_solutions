@@ -1,38 +1,86 @@
-<h2><a href="https://codeforces.com/contest/1619/problem/A" target="_blank" rel="noopener noreferrer">1619A — Square String?</a></h2>
-
-| | |
-|---|---|
-| **Difficulty** | 800 |
-| **Language** | C++23 (GCC 14-64, msys2) |
-| **Verdict** | ✅ Accepted |
-| **Problem Link** | [Codeforces 1619A](https://codeforces.com/contest/1619/problem/A) |
-
-## Topics
-`implementation` `strings`
-
----
-
-## Problem Statement
-
-<div class="header"><div class="title">A. Square String?</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>A string is called <span class="tex-font-style-it">square</span> if it is some string written twice in a row. For example, the strings "<span class="tex-font-style-tt">aa</span>", "<span class="tex-font-style-tt">abcabc</span>", "<span class="tex-font-style-tt">abab</span>" and "<span class="tex-font-style-tt">baabaa</span>" are square. But the strings "<span class="tex-font-style-tt">aaa</span>", "<span class="tex-font-style-tt">abaaab</span>" and "<span class="tex-font-style-tt">abcdabc</span>" are not square.</p><p>For a given string <span class="MathJax_Preview" style="color: inherit;"><span class="MJXp-math" id="MJXp-Span-1"><span class="MJXp-mi MJXp-italic" id="MJXp-Span-2">s</span></span></span>$s$ determine if it is square.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line of input data contains an integer <span class="MathJax_Preview" style="color: inherit;"><span class="MJXp-math" id="MJXp-Span-3"><span class="MJXp-mi MJXp-italic" id="MJXp-Span-4">t</span></span></span>$t$ (<span class="MathJax_Preview" style="color: inherit;"><span class="MJXp-math" id="MJXp-Span-5"><span class="MJXp-mn" id="MJXp-Span-6">1</span><span class="MJXp-mo" id="MJXp-Span-7" style="margin-left: 0.333em; margin-right: 0.333em;">≤</span><span class="MJXp-mi MJXp-italic" id="MJXp-Span-8">t</span><span class="MJXp-mo" id="MJXp-Span-9" style="margin-left: 0.333em; margin-right: 0.333em;">≤</span><span class="MJXp-mn" id="MJXp-Span-10">100</span></span></span>$1 \le t \le 100$) —the number of test cases.</p><p>This is followed by <span class="MathJax_Preview" style="color: inherit;"><span class="MJXp-math" id="MJXp-Span-11"><span class="MJXp-mi MJXp-italic" id="MJXp-Span-12">t</span></span></span>$t$ lines, each containing a description of one test case. The given strings consist only of lowercase Latin letters and have lengths between <span class="MathJax_Preview" style="color: inherit;"><span class="MJXp-math" id="MJXp-Span-13"><span class="MJXp-mn" id="MJXp-Span-14">1</span></span></span>$1$ and <span class="MathJax_Preview" style="color: inherit;"><span class="MJXp-math" id="MJXp-Span-15"><span class="MJXp-mn" id="MJXp-Span-16">100</span></span></span>$100$ inclusive.</p></div><div class="output-specification"><div class="section-title">Output</div><p>For each test case, output on a separate line:</p><ul> <li> <span class="tex-font-style-tt">YES</span> if the string in the corresponding test case is square, </li><li> <span class="tex-font-style-tt">NO</span> otherwise. </li></ul><p>You can output <span class="tex-font-style-tt">YES</span> and <span class="tex-font-style-tt">NO</span> in any case (for example, strings <span class="tex-font-style-tt">yEs</span>, <span class="tex-font-style-tt">yes</span>, <span class="tex-font-style-tt">Yes</span> and <span class="tex-font-style-tt">YES</span> will be recognized as a positive response).</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id0007816700265379328" id="id007144002378149352" class="input-output-copier">Copy</div></div><pre id="id0007816700265379328">10
-a
-aa
-aaa
-aaaa
-abab
-abcabc
-abacaba
-xxyy
-xyyx
-xyxy
-</pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id007300228854335087" id="id005035772670958324" class="input-output-copier">Copy</div></div><pre id="id007300228854335087">NO
-YES
-NO
-YES
-YES
-YES
-NO
-NO
-NO
-YES
-</pre></div></div></div>
+#include <bits/stdc++.h>
+using namespace std;
+ 
+// Types
+using ll = long long;
+using ull = unsigned long long;
+using ld = long double;
+using vi = vector<int>;
+using vll = vector<ll>;
+using pii = pair<int,int>;
+using pll = pair<ll,ll>;
+ 
+// Constants
+constexpr int MOD = 1000000007;
+constexpr ll INF = 1000000000000000000LL;
+ 
+// Macros
+#define fastio ios::sync_with_stdio(false); cin.tie(nullptr)
+#define pb push_back
+#define eb emplace_back
+#define mp make_pair
+#define F first
+#define S second
+#define all(v) (v).begin(), (v).end()
+#define rall(v) (v).rbegin(), (v).rend()
+#define sz(v) ((int)(v).size())
+ 
+// Loops
+#define rep(i,a,b) for(int i=(a);i<(b);++i)
+#define repn(i,n) for(int i=0;i<(n);++i)
+#define rev(i,a,b) for(int i=(a);i>=(b);--i)
+#define each(x,v) for(auto &x:v)
+ 
+// I/O Helpers
+#define read(a,n) for(int i=0;i<(n);++i) cin>>a[i]
+#define printv(v) for(auto &x:v) cout<<x<<' '; cout<<'
+'
+#define yes cout<<"YES
+"
+#define no cout<<"NO
+"
+#define nl cout<<'
+'
+ 
+// Number Theory
+bool is_prime(ll n){ if(n<2) return false; if(n==2||n==3) return true; if(n%2==0||n%3==0) return false; for(ll i=5;i*i<=n;i+=6) if(n%i==0||n%(i+2)==0) return false; return true; }
+ 
+// Binary search on Answer
+bool check(ll mid){
+    return true;
+}
+//First True(For Minimum valid)
+ll first_true(ll l,ll r){ll ans=r; while(l<=r){ll mid=l+(r-l)/2; if(check(mid)){ans=mid;r=mid-1;}else l=mid+1;}return ans;}
+//Last True(For Maximum valid)
+ll last_true(ll l, ll r){ll ans=l; while(l<=r){ll mid=l+(r-l)/2;if(check(mid)){ans=mid;l=mid+1;}else r=mid-1;}return ans;}
+ 
+void solve(){
+    string s;
+    cin>>s;
+    int n=s.size();
+    if(n%2!=0){
+        no;
+        return;
+    }
+    bool pos=true;
+    int x=n/2;
+    for(int i=0;i<x;i++){
+        if(s[i]==s[i+x]){
+            continue;
+        }
+        else{
+            pos=false;
+            break;
+        }
+    }
+    if(pos) yes;
+    else no;
+}
+ 
+int main(){
+    fastio;
+    int t=1;
+     cin>>t;
+    while(t--) solve();
+    return 0;
+}
