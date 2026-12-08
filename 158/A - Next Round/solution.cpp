@@ -1,57 +1,61 @@
 #include <bits/stdc++.h>
 using namespace std;
- 
-// Types
-using ll = long long;
-using ull = unsigned long long;
-using ld = long double;
-using vi = vector<int>;
-using vll = vector<ll>;
- 
-// Constants
-constexpr int MOD = 1000000007;
-constexpr ll INF = 1000000000000000000LL;
- 
-// Macros
-#define fast ios::sync_with_stdio(false); cin.tie(nullptr)
+ 
+// --- SPEED ---
+#define fastio ios_base::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL);
+ 
+// --- DATA TYPES ---
+typedef long long ll;
+typedef long double ld;
+typedef vector<int> vi;
+typedef vector<ll> vll;
+typedef pair<int, int> pii;
+typedef pair<ll, ll> pll;
+ 
+// --- LOOPS ---
+#define rep(i, a, b) for(int i = a; i < b; i++)
+#define rep_n(i, n) for (int i = 0; i < n; i++)
+#define rev(i, a, b) for (int i = a; i >= b; i--)
+ 
+// --- CONVENIENCE ---
 #define pb push_back
+#define all(v) v.begin(), v.end()
+#define rall(v) v.rbegin(), v.rend()
+#define sz(a) (int)a.size()
 #define F first
 #define S second
-#define all(v) (v).begin(), (v).end()
-#define rall(v) (v).rbegin(), (v).rend()
-#define sz(v) ((int)(v).size())
- 
-// I/O
-#define read(a,n) for(int i=0;i<n;i++) cin>>a[i]
-#define print(v) for(auto x:v) cout<<x<<' '; cout<<'
-'
-#define yes cout<<"YES
-"
-#define no cout<<"NO
-"
-#define nl cout<<'
-'
- 
-void solve(){
-    int n,k;
+ 
+// --- CONSTANTS ---
+const int MOD = 1e9 + 7;
+const ll INF = 1e18;
+ 
+// --- LOGIC ---
+void solve() {
+    int n,k,x=0;
     cin>>n>>k;
-    vi v(n);
-    read(v,n);
-    int ans=0;
-    for(int i=0;i<n;i++)if(v[i]>=v[k-1]&&v[i]>0)ans++;
-    cout<<ans<<"
-";
-}
+    int arr[n];
  
-signed main(){
-    fast;
- 
-    int test_case=1;
-    // cin>>test_case;
- 
-    while(test_case--){
-        solve();
+    rep_n(i,n){
+        cin>>arr[i];
     }
  
+    rep_n(i,n){
+        if(arr[i]>=arr[k-1] && arr[i]>0){
+            x++;
+        }
+    }
+ 
+    cout<<x<<endl;
+}
+ 
+int main() {
+    fastio;
+ 
+    int t = 1;
+    
+    while(t--) {
+        solve();
+    }
+    
     return 0;
 }
