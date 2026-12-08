@@ -1,52 +1,50 @@
 #include <bits/stdc++.h>
 using namespace std;
  
-// Types
-using ll = long long;
-using ull = unsigned long long;
-using ld = long double;
-using vi = vector<int>;
-using vll = vector<ll>;
+// --- SPEED ---
+#define fastio ios_base::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL);
  
-// Constants
-constexpr int MOD = 1000000007;
-constexpr ll INF = 1000000000000000000LL;
+// --- DATA TYPES ---
+typedef long long ll;
+typedef long double ld;
+typedef vector<int> vi;
+typedef vector<ll> vll;
+typedef pair<int, int> pii;
+typedef pair<ll, ll> pll;
  
-// Macros
-#define fast ios::sync_with_stdio(false); cin.tie(nullptr)
+// --- LOOPS ---
+#define rep(i, a, b) for(int i = a; i < b; i++)
+#define rep_n(i, n) for (int i = 0; i < n; i++)
+#define rev(i, a, b) for (int i = a; i >= b; i--)
+ 
+// --- CONVENIENCE ---
 #define pb push_back
+#define all(v) v.begin(), v.end()
+#define rall(v) v.rbegin(), v.rend()
+#define sz(a) (int)a.size()
 #define F first
 #define S second
-#define all(v) (v).begin(), (v).end()
-#define rall(v) (v).rbegin(), (v).rend()
-#define sz(v) ((int)(v).size())
  
-// I/O
-#define read(a,n) for(int i=0;i<n;i++) cin>>a[i]
-#define print(v) for(auto x:v) cout<<x<<' '; cout<<'
-'
-#define yes cout<<"YES
-"
-#define no cout<<"NO
-"
-#define nl cout<<'
-'
+// --- CONSTANTS ---
+const int MOD = 1e9 + 7;
+const ll INF = 1e18;
  
-void solve(){
+// --- LOGIC ---
+void solve() {
     int x;
     cin>>x;
-    cout<<ceil(x/5.0);
+    cout<<(x+4)/5;
 }
  
-signed main(){
-    fast;
+int main() {
+    fastio;
  
-    int test_case=1;
-    // cin>>test_case;
- 
-    while(test_case--){
+    int t = 1;
+    // cin >> t; 
+    
+    while(t--) {
         solve();
     }
- 
+    
     return 0;
 }
