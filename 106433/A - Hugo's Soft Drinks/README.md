@@ -1,0 +1,17 @@
+<h2><a href="https://codeforces.com/contest/106433/problem/A" target="_blank" rel="noopener noreferrer">106433A — Hugo's Soft Drinks</a></h2>
+
+| | |
+|---|---|
+| **Difficulty** | Unrated |
+| **Language** | C++23 (GCC 14-64, msys2) |
+| **Verdict** | ✅ Accepted |
+| **Problem Link** | [Codeforces 106433A](https://codeforces.com/contest/106433/problem/A) |
+
+## Topics
+_No tags available_
+
+---
+
+## Problem Statement
+
+<div class="header"><div class="title">B. Borze</div><div class="time-limit"><div class="property-title">time limit per test</div>2 seconds</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard" style="font-weight: bold"><div class="property-title">input</div>stdin</div><div class="output-file output-standard" style="font-weight: bold"><div class="property-title">output</div>stdout</div></div><div><p>Ternary numeric notation is quite popular in Berland. To telegraph the ternary number the Borze alphabet is used. Digit 0 is transmitted as <span class="tex-font-style-tt">«.»</span>, 1 as <span class="tex-font-style-tt">«-.»</span> and 2 as <span class="tex-font-style-tt">«--»</span>. You are to decode the Borze code, i.e. to find out the ternary number given its representation in Borze alphabet.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains a number in Borze code. The length of the string is between 1 and 200 characters. It's guaranteed that the given string is a valid Borze code of some ternary number (this number can have leading zeroes).</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output the decoded ternary number. It can have leading zeroes.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id009289565889051482" id="id0017061673175017533" class="input-output-copier">Copy</div></div><pre id="id009289565889051482">.-.--<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id009110966977494281" id="id008712436604212623" class="input-output-copier">Copy</div></div><pre id="id009110966977494281">012</pre></div><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id009124420813886976" id="id005477621041994436" class="input-output-copier">Copy</div></div><pre id="id009124420813886976">--.<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id008441726031085032" id="id00850916205075256" class="input-output-copier">Copy</div></div><pre id="id008441726031085032">20</pre></div><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id00061488732684772285" id="id007233328130912676" class="input-output-copier">Copy</div></div><pre id="id00061488732684772285">-..-.--<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id007869970965701013" id="id004841504830203208" class="input-output-copier">Copy</div></div><pre id="id007869970965701013">1012</pre></div></div></div>
