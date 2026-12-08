@@ -6,31 +6,31 @@
 
 | Total Problems | Topics |
 |---|---|
-| 325 | 27 |
+| 338 | 27 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (2)
-- [Uncategorized](#uncategorized) (26)
+- [Uncategorized](#uncategorized) (36)
 - [binary search](#binary-search) (15)
-- [bitmasks](#bitmasks) (4)
+- [bitmasks](#bitmasks) (5)
 - [brute force](#brute-force) (46)
 - [combinatorics](#combinatorics) (1)
-- [constructive algorithms](#constructive-algorithms) (27)
+- [constructive algorithms](#constructive-algorithms) (29)
 - [data structures](#data-structures) (12)
 - [dfs and similar](#dfs-and-similar) (4)
 - [dp](#dp) (17)
 - [expression parsing](#expression-parsing) (1)
-- [games](#games) (11)
+- [games](#games) (12)
 - [geometry](#geometry) (2)
 - [graph matchings](#graph-matchings) (1)
-- [graphs](#graphs) (3)
-- [greedy](#greedy) (96)
+- [graphs](#graphs) (4)
+- [greedy](#greedy) (97)
 - [hashing](#hashing) (2)
 - [implementation](#implementation) (143)
-- [math](#math) (111)
+- [math](#math) (113)
 - [number theory](#number-theory) (22)
 - [probabilities](#probabilities) (1)
 - [schedules](#schedules) (2)
@@ -58,12 +58,17 @@
 | 100942G | [Pots](https://codeforces.com/contest/100942/problem/G) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/100942/G%20-%20Pots/solution.cpp) |
 | 102951B | [Studying Algorithms](https://codeforces.com/contest/102951/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/102951/B%20-%20Studying%20Algorithms/solution.cpp) |
 | 102961ZE | [Array Division](https://codeforces.com/contest/102961/problem/ZE) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/102961/ZE%20-%20Array%20Division/solution.cpp) |
+| 104289A | [String Removal](https://codeforces.com/contest/104289/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/104289/A%20-%20String%20Removal/solution.cpp) |
+| 104289B | [OR-bitax](https://codeforces.com/contest/104289/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/104289/B%20-%20OR-bitax/solution.cpp) |
 | 104536A | [XOR Permutation](https://codeforces.com/contest/104536/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/104536/A%20-%20XOR%20Permutation/solution.cpp) |
 | 104536B | [Maximize the Mean](https://codeforces.com/contest/104536/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/104536/B%20-%20Maximize%20the%20Mean/solution.cpp) |
 | 104536H | [Sort Permutation](https://codeforces.com/contest/104536/problem/H) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/104536/H%20-%20Sort%20Permutation/solution.cpp) |
 | 105059A | [Luddy Rocks](https://codeforces.com/contest/105059/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/105059/A%20-%20Luddy%20Rocks/solution.cpp) |
 | 105059B | [Bus Routes](https://codeforces.com/contest/105059/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/105059/B%20-%20Bus%20Routes/solution.cpp) |
+| 105494A | [Problem Statement](https://codeforces.com/contest/105494/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/105494/A%20-%20Problem%20Statement/solution.cpp) |
+| 105494B | [Ant Hill](https://codeforces.com/contest/105494/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/105494/B%20-%20Ant%20Hill/solution.cpp) |
 | 105819A | [Lily Pads](https://codeforces.com/contest/105819/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/105819/A%20-%20Lily%20Pads/solution.cpp) |
+| 106110C | [Integer Overflow](https://codeforces.com/contest/106110/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106110/C%20-%20Integer%20Overflow/solution.cpp) |
 | 106136A | [Golden Alleyway](https://codeforces.com/contest/106136/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106136/A%20-%20Golden%20Alleyway/solution.cpp) |
 | 106136B | [Seeing is believing](https://codeforces.com/contest/106136/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106136/B%20-%20Seeing%20is%20believing/solution.cpp) |
 | 106136C | [Time Trouble](https://codeforces.com/contest/106136/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106136/C%20-%20Time%20Trouble/solution.cpp) |
@@ -78,7 +83,12 @@
 | 106619H | [Standoff](https://codeforces.com/contest/106619/problem/H) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106619/H%20-%20Standoff/solution.cpp) |
 | 106631F | [Fraction Again!](https://codeforces.com/contest/106631/problem/F) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106631/F%20-%20Fraction%20Again!/solution.cpp) |
 | 106641A | [Blackout Math](https://codeforces.com/contest/106641/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106641/A%20-%20Blackout%20Math/solution.cpp) |
+| 106679A | [High Frequency](https://codeforces.com/contest/106679/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106679/A%20-%20High%20Frequency/solution.cpp) |
 | 106705A | [Guizhou Historic Cities](https://codeforces.com/contest/106705/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106705/A%20-%20Guizhou%20Historic%20Cities/solution.cpp) |
+| 106711A | [Where Are We?](https://codeforces.com/contest/106711/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106711/A%20-%20Where%20Are%20We%3F/solution.cpp) |
+| 106728A | [TOPC Crit](https://codeforces.com/contest/106728/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106728/A%20-%20TOPC%20Crit/solution.cpp) |
+| 106728B | [The Secret of Fats](https://codeforces.com/contest/106728/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106728/B%20-%20The%20Secret%20of%20Fats/solution.cpp) |
+| 106741A | [Magikarp and Bonds](https://codeforces.com/contest/106741/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/106741/A%20-%20Magikarp%20and%20Bonds/solution.cpp) |
 
 ### binary search
 
@@ -108,6 +118,7 @@
 | 1915A | [Odd One Out](https://codeforces.com/contest/1915/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/1915/A%20-%20Odd%20One%20Out/solution.cpp) |
 | 2200B | [Deletion Sort](https://codeforces.com/contest/2200/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2200/B%20-%20Deletion%20Sort/solution.cpp) |
 | 2245C | [MEXOR](https://codeforces.com/contest/2245/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2245/C%20-%20MEXOR/solution.cpp) |
+| 2271C | [XOR Problem](https://codeforces.com/contest/2271/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2271/C%20-%20XOR%20Problem/solution.cpp) |
 
 ### brute force
 
@@ -197,6 +208,8 @@
 | 2247A | [Zero Sum](https://codeforces.com/contest/2247/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2247/A%20-%20Zero%20Sum/solution.cpp) |
 | 2247B | [Yet Another Constructive](https://codeforces.com/contest/2247/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2247/B%20-%20Yet%20Another%20Constructive/solution.cpp) |
 | 2250B | [String Construction](https://codeforces.com/contest/2250/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2250/B%20-%20String%20Construction/solution.cpp) |
+| 2271A | [Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2271/A%20-%20Robot%20Odd%20Moves/solution.cpp) |
+| 2271C | [XOR Problem](https://codeforces.com/contest/2271/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2271/C%20-%20XOR%20Problem/solution.cpp) |
 
 ### data structures
 
@@ -266,6 +279,7 @@
 | 2228B | [Remilia Plays Soku](https://codeforces.com/contest/2228/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2228/B%20-%20Remilia%20Plays%20Soku/solution.cpp) |
 | 2237A | [Destroying Towers](https://codeforces.com/contest/2237/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2237/A%20-%20Destroying%20Towers/solution.cpp) |
 | 2244A | [Iskander and Drawings](https://codeforces.com/contest/2244/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2244/A%20-%20Iskander%20and%20Drawings/solution.cpp) |
+| 2271B | [MEX Game](https://codeforces.com/contest/2271/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2271/B%20-%20MEX%20Game/solution.cpp) |
 | 2292D | [Unexpected Precipitation](https://codeforces.com/contest/2292/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2292/D%20-%20Unexpected%20Precipitation/solution.cpp) |
 
 ### geometry
@@ -288,6 +302,7 @@
 | 500A | [New Year Transportation](https://codeforces.com/contest/500/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/500/A%20-%20New%20Year%20Transportation/solution.cpp) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/520/B%20-%20Two%20Buttons/solution.cpp) |
 | 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.cpp) |
+| 2271C | [XOR Problem](https://codeforces.com/contest/2271/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2271/C%20-%20XOR%20Problem/solution.cpp) |
 
 ### greedy
 
@@ -389,6 +404,7 @@
 | 2253A | [The Best Card](https://codeforces.com/contest/2253/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2253/A%20-%20The%20Best%20Card/solution.cpp) |
 | 2254C1 | [Marenol (easy version)](https://codeforces.com/contest/2254/problem/C1) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2254/C1%20-%20Marenol%20(easy%20version)/solution.cpp) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.cpp) |
+| 2271C | [XOR Problem](https://codeforces.com/contest/2271/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2271/C%20-%20XOR%20Problem/solution.cpp) |
 
 ### hashing
 
@@ -660,6 +676,8 @@
 | 2257B | [Gigantomachy](https://codeforces.com/contest/2257/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2257/B%20-%20Gigantomachy/solution.cpp) |
 | 2258A | [Odd Eraser](https://codeforces.com/contest/2258/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2258/A%20-%20Odd%20Eraser/solution.cpp) |
 | 2259B | [Minus Two](https://codeforces.com/contest/2259/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2259/B%20-%20Minus%20Two/solution.cpp) |
+| 2271A | [Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2271/A%20-%20Robot%20Odd%20Moves/solution.cpp) |
+| 2271C | [XOR Problem](https://codeforces.com/contest/2271/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/mitratanmoy246/cf_solutions/blob/HEAD/2271/C%20-%20XOR%20Problem/solution.cpp) |
 
 ### number theory
 
