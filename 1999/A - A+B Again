@@ -1,34 +1,97 @@
-<h2><a href="https://codeforces.com/contest/1999/problem/A" target="_blank" rel="noopener noreferrer">1999A — A+B Again?</a></h2>
-
-| | |
-|---|---|
-| **Difficulty** | 800 |
-| **Language** | C++23 (GCC 14-64, msys2) |
-| **Verdict** | ✅ Accepted |
-| **Problem Link** | [Codeforces 1999A](https://codeforces.com/contest/1999/problem/A) |
-
-## Topics
-`implementation` `math`
-
----
-
-## Problem Statement
-
-<div class="header"><div class="title">A. A+B Again?</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Given a two-digit positive integer $$$n$$$, find the sum of its digits.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains an integer $$$t$$$ ($$$1 \leq t \leq 90$$$) — the number of test cases.</p><p>The only line of each test case contains a single two-digit positive integer $$$n$$$ ($$$10 \leq n \leq 99$$$).</p></div><div class="output-specification"><div class="section-title">Output</div><p>For each test case, output a single integer — the sum of the digits of $$$n$$$.</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id007914242245698494" id="id00009966283540275511" class="input-output-copier">Copy</div></div><pre data-content="8
-77
-21
-40
-34
-19
-84
-10
-99
-" id="id007914242245698494"><div class="test-example-line test-example-line-even test-example-line-0">8</div><div class="test-example-line test-example-line-odd test-example-line-1">77</div><div class="test-example-line test-example-line-even test-example-line-2">21</div><div class="test-example-line test-example-line-odd test-example-line-3">40</div><div class="test-example-line test-example-line-even test-example-line-4">34</div><div class="test-example-line test-example-line-odd test-example-line-5">19</div><div class="test-example-line test-example-line-even test-example-line-6">84</div><div class="test-example-line test-example-line-odd test-example-line-7">10</div><div class="test-example-line test-example-line-even test-example-line-8">99</div></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id006604555617064317" id="id003963539909303224" class="input-output-copier">Copy</div></div><pre id="id006604555617064317">14
-3
-4
-7
-10
-12
-1
-18
-</pre></div></div></div>
+#include <bits/stdc++.h>
+#include <ext/pb_ds/assoc_container.hpp>
+#include <ext/pb_ds/tree_policy.hpp>
+ 
+using namespace std;
+using namespace __gnu_pbds;
+ 
+#define fastio() ios_base::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL)
+ 
+typedef tree<int, null_type, less<int>, rb_tree_tag, tree_order_statistics_node_update> oset;
+typedef tree<int, null_type, greater<int>, rb_tree_tag, tree_order_statistics_node_update> oset_desc;
+ 
+using ll = long long;
+using ld = long double;
+using vi = vector<int>;
+using vll = vector<ll>;
+using pii = pair<int, int>;
+using pll = pair<ll, ll>;
+#define mp make_pair
+#define F first
+#define S second
+ 
+#define pb push_back
+#define eb emplace_back
+#define all(v) (v).begin(), (v).end()
+#define rall(v) (v).rbegin(), (v).rend()
+#define sz(a) ((int)(a).size())
+ 
+#define rep(i, a, b) for(int i = (a); i < (b); ++i)
+#define repn(i, n) for(int i = 0; i < (n); ++i)
+#define rev(i, a, b) for(int i = (a); i >= (b); --i)
+#define rep_str(i, s) for(int i = 0; s[i] != '\0'; ++i)
+#define each(x, a) for(auto &x : a)
+ 
+#define read(a, n) do { for(int i = 0; i < (n); ++i) cin >> a[i]; } while(0)
+#define read1(a, n) do { for(int i = 1; i <= (n); ++i) cin >> a[i]; } while(0)
+#define printv(a) for(auto &x : a) cout << x << " "; cout << "
+";
+ 
+#define vec2d(v, n, m, val) vector<vector<int>> v(n, vector<int>(m, val))
+#define vec2dll(v, n, m, val) vector<vector<ll>> v(n, vector<ll>(m, val))
+ 
+const int MOD = 1e9 + 7;
+const ll LINF = 1e18;
+ 
+ll gcd(ll a, ll b) { return b == 0 ? a : gcd(b, a % b); }
+ll lcm(ll a, ll b) { return (a / gcd(a, b)) * b; }
+ll binpow(ll a, ll b, ll m = MOD) { ll res = 1; a %= m; while (b > 0) { if (b & 1) res = res * a % m; a = a * a % m; b >>= 1; } return res; }
+ 
+template<typename T> bool chkmin(T &a, T b) { return (b < a ? a = b, 1 : 0); }
+template<typename T> bool chkmax(T &a, T b) { return (b > a ? a = b, 1 : 0); }
+ 
+#ifndef ONLINE_JUDGE
+#define debug(x) cerr << #x <<" = "; _print(x); cerr << endl;
+#else
+#define debug(x)
+#endif
+ 
+void _print(ll t) {cerr << t;}
+void _print(int t) {cerr << t;}
+void _print(string t) {cerr << t;}
+void _print(char t) {cerr << t;}
+void _print(ld t) {cerr << t;}
+void _print(double t) {cerr << t;}
+template <class T, class V> void _print(pair <T, V> p);
+template <class T> void _print(vector <T> v);
+template <class T> void _print(set <T> v);
+template <class T, class V> void _print(map <T, V> v);
+template <class T> void _print(multiset <T> v);
+template <class T, class V> void _print(pair <T, V> p) {cerr << "{"; _print(p.F); cerr << ","; _print(p.S); cerr << "}";}
+template <class T> void _print(vector <T> v) {cerr << "[ "; for (T i : v) {_print(i); cerr << " ";} cerr << "]";}
+template <class T> void _print(set <T> v) {cerr << "[ "; for (T i : v) {_print(i); cerr << " ";} cerr << "]";}
+template <class T> void _print(multiset <T> v) {cerr << "[ "; for (T i : v) {_print(i); cerr << " ";} cerr << "]";}
+template <class T, class V> void _print(map <T, V> v) {cerr << "[ "; for (auto i : v) {_print(i); cerr << " ";} cerr << "]";}
+ 
+void solve() {
+    string s;
+    cin>>s;
+    int sum=0;
+    for(int i=0;s[i]!='\0';i++){
+        sum+=s[i]-'0';
+    }
+    cout<<sum<<endl;
+}
+ 
+int main() {
+    fastio();
+ 
+    int t=1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+    return 0;
+}
