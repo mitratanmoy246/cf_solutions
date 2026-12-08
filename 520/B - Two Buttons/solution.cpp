@@ -1,59 +1,35 @@
-#include <bits/stdc++.h>
+#include<bits/stdc++.h>
 using namespace std;
  
-// Types
-using ll = long long;
-using ull = unsigned long long;
-using ld = long double;
-using vi = vector<int>;
-using vll = vector<ll>;
- 
-// Constants
-constexpr int MOD = 1000000007;
-constexpr ll INF = 1000000000000000000LL;
- 
-// Macros
-#define fast ios::sync_with_stdio(false); cin.tie(nullptr)
-#define pb push_back
-#define F first
-#define S second
-#define all(v) (v).begin(), (v).end()
-#define rall(v) (v).rbegin(), (v).rend()
-#define sz(v) ((int)(v).size())
- 
-// I/O
-#define read(a,n) for(int i=0;i<n;i++) cin>>a[i]
-#define print(v) for(auto x:v) cout<<x<<' '; cout<<'
-'
-#define yes cout<<"YES
-"
-#define no cout<<"NO
-"
-#define nl cout<<'
-'
- 
-void solve(){
+int main(){
     int n,m;
     cin>>n>>m;
-    int ans=0;
-    while(m>n){
-        if(m%2==0)m/=2;
-        else m++;
-        ans++;
+    queue<int> q;
+    int dis[20000]={0};
+    q.push(n);
+ 
+ 
+    //forgot to add visited nodes
+    bool vis[20000]={false};
+    vis[n]=true;
+ 
+    while(!q.empty()){
+        int x= q.front();
+        q.pop();
+        if(x==m){
+            cout<<dis[x]<<endl;
+            return 0;
+        }
+        if(x<m && !vis[x*2]){
+            q.push(x*2);
+            vis[x*2]=true;
+            dis[x*2]=dis[x]+1;
+        }
+        if(x>1 && !vis[x-1]){
+            q.push(x-1);
+            vis[x-1]=true;
+            dis[x-1]=dis[x]+1;
+        }
     }
-    ans+=n-m;
-    cout<<ans<<endl;
-}
- 
-int main(){
-    fast;
- 
-    int test_case=1;
-    // cin>>test_case;
- 
-    while(test_case--){
-        solve();
-    }
- 
     return 0;
 }
