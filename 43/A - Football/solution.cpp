@@ -7,66 +7,75 @@ using ull = unsigned long long;
 using ld = long double;
 using vi = vector<int>;
 using vll = vector<ll>;
+using pii = pair<int,int>;
+using pll = pair<ll,ll>;
  
 // Constants
 constexpr int MOD = 1000000007;
 constexpr ll INF = 1000000000000000000LL;
  
 // Macros
-#define fast ios::sync_with_stdio(false); cin.tie(nullptr)
+#define fastio ios::sync_with_stdio(false); cin.tie(nullptr)
 #define pb push_back
+#define eb emplace_back
+#define mp make_pair
 #define F first
 #define S second
 #define all(v) (v).begin(), (v).end()
 #define rall(v) (v).rbegin(), (v).rend()
 #define sz(v) ((int)(v).size())
  
-// I/O
-#define read(a,n) for(int i=0;i<n;i++) cin>>a[i]
-#define print(v) for(auto x:v) cout<<x<<' '; cout<<"
-"
+// Loops
+#define rep(i,a,b) for(int i=(a);i<(b);++i)
+#define repn(i,n) for(int i=0;i<(n);++i)
+#define rev(i,a,b) for(int i=(a);i>=(b);--i)
+#define each(x,v) for(auto &x:v)
+ 
+// I/O Helpers
+#define read(a,n) for(int i=0;i<(n);++i) cin>>a[i]
+#define printv(v) for(auto &x:v) cout<<x<<' '; cout<<'
+'
 #define yes cout<<"YES
 "
 #define no cout<<"NO
 "
-#define nl cout<<"
-"
+#define nl cout<<'
+'
  
 // Number Theory
-bool is_prime(ll n){if(n<2) return false; if(n==2||n==3) return true; if(n%2==0||n%3==0) return false; for(ll i=5;i*i<=n;i+=6) if(n%i==0||n%(i+2)==0) return false; return true;}
+bool is_prime(ll n){ if(n<2) return false; if(n==2||n==3) return true; if(n%2==0||n%3==0) return false; for(ll i=5;i*i<=n;i+=6) if(n%i==0||n%(i+2)==0) return false; return true; }
  
-// Binary Search on Answer
-bool check(ll mid){return true;}
-// First True (Minimum Valid Answer)
-ll first_true(ll l,ll r){ll ans=r; while(l<=r){ll mid=l+(r-l)/2; if(check(mid)) ans=mid,r=mid-1; else l=mid+1;} return ans;}
-// Last True (Maximum Valid Answer)
-ll last_true(ll l,ll r){ll ans=l; while(l<=r){ll mid=l+(r-l)/2; if(check(mid)) ans=mid,l=mid+1; else r=mid-1;} return ans;}
+// Binary search on Answer
+bool check(ll mid){
+    return true;
+}
+//First True(For Minimum valid)
+ll first_true(ll l,ll r){ll ans=r; while(l<=r){ll mid=l+(r-l)/2; if(check(mid)){ans=mid;r=mid-1;}else l=mid+1;}return ans;}
+//Last True(For Maximum valid)
+ll last_true(ll l, ll r){ll ans=l; while(l<=r){ll mid=l+(r-l)/2;if(check(mid)){ans=mid;l=mid+1;}else r=mid-1;}return ans;}
  
-void solve() {
+void solve(){
     int n;
     cin>>n;
-    map<string,int> mp;
-    string ans;
-    int mx=0;
-    while(n--) {
-        string s;
+    map<string,int> cnt;
+    string s,ans;
+    int max=0;
+    repn(i,n){
         cin>>s;
-        mp[s]++;
-        if(mp[s]>mx) {
-            mx=mp[s];
+        cnt[s]++;
+        if(cnt[s]>max){
+            max=cnt[s];
             ans=s;
         }
     }
-    cout<<ans;nl;
+    cout<<ans;
+    nl;
 }
  
-signed main(){
-    fast;
-    int test_case=1;
-    // cin>>test_case;
-    for(int i=1;i<=test_case;i++){
-        // cout<<"Case "<<i<<": ";
-        solve();
-    }
+int main(){
+    fastio;
+    int t=1;
+    // cin>>t;
+    while(t--) solve();
     return 0;
 }
