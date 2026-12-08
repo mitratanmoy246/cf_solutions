@@ -1,55 +1,48 @@
 #include <bits/stdc++.h>
 using namespace std;
  
-// Types
-using ll = long long;
-using ull = unsigned long long;
-using ld = long double;
-using vi = vector<int>;
-using vll = vector<ll>;
+// --- Types & Constants ---
+using ll = long long; using vi = vector<int>; using vll = vector<ll>;
+using pii = pair<int, int>; using pll = pair<ll, ll>;
+const int MOD = 1e9 + 7; const ll INF = 1e18;
  
-// Constants
-constexpr int MOD = 1000000007;
-constexpr ll INF = 1000000000000000000LL;
- 
-// Macros
-#define fast ios::sync_with_stdio(false); cin.tie(nullptr)
+// --- Fast I/O & Macros ---
+#define fastio() ios_base::sync_with_stdio(0); cin.tie(0); cout.tie(0)
 #define pb push_back
+#define sz(x) (int)(x).size()
+#define all(x) (x).begin(), (x).end()
+#define rall(x) (x).rbegin(), (x).rend()
 #define F first
 #define S second
-#define all(v) (v).begin(), (v).end()
-#define rall(v) (v).rbegin(), (v).rend()
-#define sz(v) ((int)(v).size())
- 
-// I/O
-#define read(a,n) for(int i=0;i<n;i++) cin>>a[i]
-#define print(v) for(auto x:v) cout<<x<<' '; cout<<'
-'
-#define yes cout<<"YES
+#define rep(i, a, b) for(int i = a; i < (b); ++i)
+#define rev(i, a, b) for(int i = a; i >= (b); --i)
+#define each(a, x) for(auto& a : x)
+#define yes cout << "YES
 "
-#define no cout<<"NO
+#define no cout << "NO
 "
-#define nl cout<<'
-'
  
-void solve(){
+// --- Math & Utils ---
+template<class T> bool cmin(T& a, const T& b) { return b < a ? a = b, 1 : 0; }
+template<class T> bool cmax(T& a, const T& b) { return a < b ? a = b, 1 : 0; }
+ll gcd(ll a, ll b) { return b ? gcd(b, a % b) : a; }
+ll lcm(ll a, ll b) { return (a / gcd(a, b)) * b; }
+ll binpow(ll a, ll b, ll m = MOD) { ll r = 1; a %= m; while(b) { if(b&1) r = r * a % m; a = a * a % m; b >>= 1; } return r; }
+bool is_prime(ll n) { if(n<2) return 0; if(n%2==0||n%3==0) return n<=3; for(ll i=5; i*i<=n; i+=6) if(n%i==0||n%(i+2)==0) return 0; return 1; }
+ 
+// --- Solution ---
+void solve() {
     ll n,k;
     cin>>n>>k;
-    ll odd= (n+1)/2;
-    if(k<=odd) cout<<2*k-1;
+    ll odd=(n+1)/2;
+    if(k<=odd)cout<<2*k-1;
     else cout<<2*(k-odd);
-    nl;
 }
  
-int main(){
-    fast;
- 
-    int test_case=1;
-    // cin>>test_case;
- 
-    while(test_case--){
-        solve();
-    }
- 
+int main() {
+    fastio();
+    int t = 1; 
+    //cin >> t;
+    while(t--) solve();
     return 0;
 }
