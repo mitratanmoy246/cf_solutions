@@ -1,18 +1,16 @@
 #include <bits/stdc++.h>
 using namespace std;
  
-// Types
+#define int long long
+#define double long double
 using ll = long long;
 using ull = unsigned long long;
-using ld = long double;
 using vi = vector<int>;
 using vll = vector<ll>;
  
-// Constants
 constexpr int MOD = 1000000007;
 constexpr ll INF = 1000000000000000000LL;
  
-// Macros
 #define fast ios::sync_with_stdio(false); cin.tie(nullptr)
 #define pb push_back
 #define F first
@@ -21,7 +19,6 @@ constexpr ll INF = 1000000000000000000LL;
 #define rall(v) (v).rbegin(), (v).rend()
 #define sz(v) ((int)(v).size())
  
-// I/O
 #define read(a,n) for(int i=0;i<n;i++) cin>>a[i]
 #define print(v) for(auto x:v) cout<<x<<' '; cout<<'
 '
@@ -29,20 +26,20 @@ constexpr ll INF = 1000000000000000000LL;
 "
 #define no cout<<"NO
 "
-#define nl cout<<'
+#define endl '
 '
  
 bool is_prime(ll n){
     if(n<2) return false;
     if(n==2) return true;
     if(n%2==0) return false;
- 
+ 
     for(ll i=3;i*i<=n;i+=2){
         if(n%i==0) return false;
     }
     return true;
 }
- 
+ 
 void solve(){
     ll n;
     cin>>n;
@@ -55,11 +52,11 @@ void solve(){
     }
 }
  
-int main(){
+signed main(){
     fast;
  
     int test_case=1;
-    // cin>>test_case;
+     //cin>>test_case;
  
     while(test_case--){
         solve();
